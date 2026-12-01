@@ -1,0 +1,80 @@
+/* Colors live here; the dark-mode block below overrides them. */
+:root {
+  --bg: #ffffff;
+  --text: #18181b;
+  --muted: #71717a;
+  --underline: #a1a1aa;
+  --border: #e4e4e7;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0c0d;
+    --text: #ececee;
+    --muted: #8f8f98;
+    --underline: #55555d;
+    --border: #2a2a2e;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 12vh, 7rem) 1.25rem 5rem;
+}
+
+/* Photo floats right; the name and intro wrap around it. */
+.photo { float: right; width: 9rem; height: 9rem; margin: 0 0 1rem 1.5rem; border-radius: 16px; background: var(--border); }
+@media (max-width: 30rem) { .photo { width: 6rem; height: 6rem; margin-left: 1rem; } }
+h1 { font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.3; }
+.bio { margin-top: 1rem; }
+.bio a { white-space: nowrap; }
+
+a {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-color: var(--underline);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: text-decoration-color 0.15s;
+}
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 2px; }
+
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1.25rem; clear: both; }
+
+section { margin-top: 3.5rem; }
+
+h2 {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+/* Rows: title with a year or links on the right; details and media span the full width below. */
+.list { list-style: none; display: grid; gap: 1.25rem; }
+.list li { display: grid; grid-template-columns: 1fr auto; column-gap: 1.5rem; align-items: baseline; }
+.list b { font-weight: 500; }
+.list li > span { grid-column: 1 / -1; margin-top: 0.125rem; color: var(--muted); font-size: 0.9375rem; }
+.list span b { color: var(--text); white-space: nowrap; }
+.list li > :is(time, small) { grid-row: 1; grid-column: 2; color: var(--muted); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.list span small { font-size: inherit; white-space: nowrap; } /* keeps "Paper · Code" on one line */
+
+/* Videos and screenshots. */
+.media { grid-column: 1 / -1; display: block; margin: 0.75rem 0; border-radius: 8px; }
+video.media, .media img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; background: var(--border); }
+
+::selection { background: var(--text); color: var(--bg); }

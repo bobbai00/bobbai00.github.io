@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiadong Bai</title>
+  <meta name="description" content="PhD candidate at UC Irvine building agentic systems for human-agent collaborative data science.">
+  <meta property="og:title" content="Jiadong Bai">
+  <meta property="og:description" content="PhD candidate at UC Irvine building agentic systems for human-agent collaborative data science.">
+  <meta property="og:url" content="https://bobbai.me/">
+  <meta property="og:image" content="https://bobbai.me/images/photo.jpg">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <img class="photo" src="images/photo.jpg" alt="Jiadong Bai" width="480" height="480">
+  <h1>Jiadong Bai</h1>
+
+  <p class="bio">
+    I'm a PhD candidate in Computer Science at UC Irvine, advised by
+    <a href="https://ics.uci.edu/~chenli/">Prof. Chen Li</a>.
+    My research interests are in building agentic systems for human-agent collaborative data science.
+    I'm also interested in infrastructure software and performance optimization for
+    large-scale data processing systems.
+    Beyond research, I've worked at Snowflake, SAP, Alluxio, and Alibaba Cloud.
+    As a PPMC member of <a href="https://texera.apache.org">Apache Texera</a>, I lead the design
+    of its data lake, data infrastructure, and AI agent.
+  </p>
+
+  <nav class="links">
+    <a href="resume.pdf">Resume</a>
+    <a href="mailto:jiadongb@uci.edu">Email</a>
+    <a href="https://github.com/bobbai00">GitHub</a>
+    <a href="https://www.linkedin.com/in/jiadong-bai-a34578175/">LinkedIn</a>
+  </nav>
+
+  <!-- Each entry is <b>title</b> <span>details</span> and a <time> or <small> shown on the right. Copy one to add more. -->
+  <section>
+    <h2>Experience</h2>
+    <ul class="list">
+      <li>
+        <b>Snowflake</b>
+        <span>Software Engineer Intern · LLM observability</span>
+        <time>2026</time>
+      </li>
+      <li>
+        <b>SAP</b>
+        <span>AI Research Intern · Agentic AI for relational databases</span>
+        <time>2025</time>
+      </li>
+      <li>
+        <b>Alluxio</b>
+        <span>Software Engineer Intern · Distributed caching</span>
+        <time>2022</time>
+      </li>
+      <li>
+        <b>Alibaba Cloud</b>
+        <span>Software Engineer Intern · Optimizing cloud relational databases</span>
+        <time>2021</time>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Selected Projects</h2>
+    <ul class="list">
+      <li>
+        <b>BobFlow</b>
+        <small><a href="https://arxiv.org/abs/2611.05761">Paper</a> · <a href="https://github.com/Texera/bobflow">Code</a></small>
+        <span>We propose an agentic system for human-agent collaborative data science that uses dataflows as the abstraction: agents iteratively build and run dataflows, while analysts inspect each step and give feedback. Compared to script-based agents, it achieves up to 18.6 points higher accuracy at about a third of the inference cost.</span>
+        <video class="media" src="videos/bobflow-demo.mp4" poster="videos/bobflow-poster.webp" width="1280" height="720" controls playsinline preload="none"></video>
+      </li>
+      <li>
+        <b>Apache Texera</b>
+        <small><a href="https://texera.apache.org">Website</a> · <a href="https://github.com/apache/texera">Code</a></small>
+        <span>Open-source platform for data science and AI/ML using visual workflows. I led the effort to build its Kubernetes-based data infrastructure and its data lake on Iceberg and S3, as well as the AI agent framework that enables human-agent collaboration through workflows.</span>
+        <a class="media" href="images/texera.webp"><img src="images/texera.webp" alt="Apache Texera's workflow editor, with its AI agent building a movie-analysis workflow" width="2000" height="667" loading="lazy"></a>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <ul class="list">
+      <li>
+        <b>BobFlow: Towards Human-Agent Collaborative Data Science Using Dataflows</b>
+        <span>Under review at VLDB 2027 · <b>J. Bai</b>, Y. Huang, C. Li · <small><a href="https://arxiv.org/abs/2611.05761">Paper</a> · <a href="https://github.com/Texera/bobflow">Code</a></small></span>
+        <time>2026</time>
+      </li>
+      <li>
+        <b>Demonstration of BobFlow: Human-Agent Collaboration Using Dataflows on Data Science Tasks</b>
+        <span>VLDB Demo · <b>J. Bai</b>, Y. Huang, C. Li · <small><a href="https://www.vldb.org/pvldb/vol19/p4718-bai.pdf">Paper</a> · <a href="https://github.com/Texera/bobflow">Code</a></small></span>
+        <time>2026</time>
+      </li>
+      <li>
+        <b>TexeraAgent: An AI-Agent for Data Science Using Dataflows</b>
+        <span>ACM CAIS Workshop (Spotlight) · <b>J. Bai</b>, Y. Huang, C. Li · <small><a href="https://bauplanlabs.github.io/SAO-workshop/papers/48.pdf">Paper</a> · <a href="https://github.com/apache/texera">Code</a></small></span>
+        <time>2026</time>
+      </li>
+      <li>
+        <b>Click, Share, Learn: Teaching Data Science Using Apache Texera</b>
+        <span>EDBT · S. Asad, X. Liu, K. W. Park, X. Lin, <b>J. Bai</b>, S. Ni, Y. Huang, C. Li · <small><a href="https://doi.org/10.48786/edbt.2026.61">Paper</a> · <a href="https://github.com/apache/texera">Code</a></small></span>
+        <time>2026</time>
+      </li>
+      <li>
+        <b>DS4ALL: Teaching High-School Students Data Science and AI/ML Using the Texera Workflow Platform as a Service</b>
+        <span>DSE-K12 · <b>J. Bai</b>, X. Liu, et al. · <small><a href="https://texera.io/wp-content/uploads/2025/02/DSE-K12-Proposal-ds4all.pdf">Paper</a> · <a href="https://github.com/apache/texera">Code</a></small></span>
+        <time>2025</time>
+      </li>
+      <li>
+        <b>Reliability Groups with Standby Flying Light Specks</b>
+        <span>ACM MMSys · H. Alimohammadzadeh, S. Zhu, <b>J. Bai</b>, S. Ghandeharizadeh · <small><a href="https://doi.org/10.1145/3625468.3647606">Paper</a> · <a href="https://github.com/flyinglightspeck/StandbyFLSs">Code</a></small></span>
+        <time>2024</time>
+      </li>
+      <li>
+        <b>CloudAligner: Accelerating Single-Cell RNA Sequence Alignment with a Scalable and User-Friendly Cloud-Based Platform</b>
+        <span>Cell Bio · K. Park, <b>J. Bai</b>, et al. · <small><a href="https://texera.io/wp-content/uploads/2025/01/cloud-mapper-poster-2024.pdf">Poster</a></small></span>
+        <time>2024</time>
+      </li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
