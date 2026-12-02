@@ -8,7 +8,7 @@ One HTML page, one CSS file, no build step. Hosted free on GitHub Pages.
 | `style.css` | All the styling, light and dark. Colors are at the top. |
 | `resume.pdf` | Linked from the page. Replace the file to update it. |
 | `videos/` | The BobFlow demo compressed for the web, plus its poster frame. The original `bobflow.MP4` stays local (it's in `.gitignore`). |
-| `images/` | Your photo (`photo.jpg`, also used for link previews), the previous photo (`photo-beach.jpg`, not shown), and screenshots such as `texera.webp`. |
+| `images/` | Your photo (`photo.jpg`, also used for link previews), the previous photo (`photo-beach.jpg`, not shown), your personal email drawn as a picture (`email.svg`), and screenshots such as `texera.webp`. This repo is public, so never type that email address in any file or commit message. |
 | `favicon.svg` | Browser tab icon. |
 | `CNAME` | Tells GitHub Pages to serve the site at bobbai.me. |
 
