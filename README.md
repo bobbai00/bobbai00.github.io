@@ -5,7 +5,7 @@ One HTML page, one CSS file, no build step. Hosted free on GitHub Pages.
 | File | What it is |
 |---|---|
 | `index.html` | All the content. To add an entry, copy an `<li>` block. |
-| `style.css` | All the styling, light and dark. Colors are at the top. |
+| `style.css` | All the styling, light and dark. Colors are at the top. After changing it, raise the number in `style.css?v=2` in `index.html`; otherwise recent visitors see the old styles for up to 10 minutes. |
 | `resume.pdf` | Linked from the page. Replace the file to update it. |
 | `videos/` | The BobFlow demo compressed for the web, plus its poster frame. The original `bobflow.MP4` stays local (it's in `.gitignore`). |
 | `images/` | Your photo (`photo.jpg`, also used for link previews), the previous photo (`photo-beach.jpg`, not shown), your personal email drawn as a picture (`email.svg`), and screenshots such as `texera.webp`. This repo is public, so never type that email address in any file or commit message. |
